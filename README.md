@@ -245,7 +245,7 @@ Install the following software before setting up the application:
 ### Step 1: Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/Layasree-ammulu/Virtual-Reverse-Vendoring-Machine.git
 ```
 
 Navigate to the project directory:
