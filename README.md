@@ -83,68 +83,16 @@ The application integrates a web-based frontend, server-side processing, object 
 
 The application follows a web-based architecture consisting of a frontend, backend, database, and object detection component.
 
-```text
-                  VIRTUAL REVERSE VENDING MACHINE
-
-                            USER
-                              |
-                              v
-                     +------------------+
-                     |   Web Interface  |
-                     +------------------+
-                              |
-                              v
-                     +------------------+
-                     | User Registration|
-                     |   and Login      |
-                     +------------------+
-                              |
-                              v
-                     +------------------+
-                     | Plastic Item     |
-                     | Detection        |
-                     +------------------+
-                              |
-                              v
-                     +------------------+
-                     | Item Classification|
-                     +------------------+
-                              |
-                              v
-                     +------------------+
-                     | Point Calculation|
-                     +------------------+
-                              |
-                              v
-                     +------------------+
-                     | Reward Management|
-                     +------------------+
-                              |
-                              v
-                     +------------------+
-                     |   MySQL Database |
-                     +------------------+
-                              |
-                  +-----------+-----------+
-                  |           |           |
-                  v           v           v
-              User Data   Recycling   Reward Data
-                           Records
-                              |
-                              v
-                     +------------------+
-                     | Leaderboard      |
-                     +------------------+
-                              |
-                              v
-                       User Participation
-```
+<img width="1000" height="700" alt="image" src="https://github.com/user-attachments/assets/e3cd6dc2-5f2a-441b-b328-0d1bb03ac8c6" />
 
 ---
 
 ## System Workflow
 
 The general workflow of the Virtual Reverse Vending Machine is as follows:
+
+<img width="700" height="500" alt="flowchart" src="https://github.com/user-attachments/assets/eff6e36f-da78-45ce-b808-9a98dbd86c32" />
+
 
 ### Step 1: User Registration
 
