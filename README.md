@@ -83,7 +83,7 @@ The application integrates a web-based frontend, server-side processing, object 
 
 The application follows a web-based architecture consisting of a frontend, backend, database, and object detection component.
 
-<img width="1000" height="700" alt="image" src="https://github.com/user-attachments/assets/e3cd6dc2-5f2a-441b-b328-0d1bb03ac8c6" />
+<img width="1000" height="650" alt="image" src="https://github.com/user-attachments/assets/e3cd6dc2-5f2a-441b-b328-0d1bb03ac8c6" />
 
 ---
 
@@ -91,7 +91,7 @@ The application follows a web-based architecture consisting of a frontend, backe
 
 The general workflow of the Virtual Reverse Vending Machine is as follows:
 
-<img width="700" height="500" alt="flowchart" src="https://github.com/user-attachments/assets/eff6e36f-da78-45ce-b808-9a98dbd86c32" />
+<img width="1000" height="650" alt="flowchart" src="https://github.com/user-attachments/assets/eff6e36f-da78-45ce-b808-9a98dbd86c32" />
 
 
 ### Step 1: User Registration
@@ -181,29 +181,19 @@ The application is organized into the following functional modules:
 The project is organized into frontend, backend, and database-related components.
 
 ```text
-Virtual-Reverse-Vending-Machine/
+Virtual-Reverse-Vendoring-Machine/
 │
-├── frontend/
-│   ├── HTML Pages
-│   ├── CSS Files
-│   ├── JavaScript Files
-│   └── Detection-related Files
-│
-├── backend/
-│   ├── JSP Files
-│   └── Server-side Logic
-│
-├── database/
-│   └── SQL Files
-│
-├── screenshots/
-│   ├── login.png
-│   ├── registration.png
-│   ├── dashboard.png
-│   ├── detection.png
-│   ├── rewards.png
-│   └── leaderboard.png
-│
+├── my_model/
+├── aboutpage.html
+├── help.html
+├── homepage.html
+├── leader.jsp
+├── login.html
+├── login.jsp
+├── machine.html
+├── machine.jsp
+├── redeems.html
+├── register.html
 └── README.md
 ```
 
@@ -303,43 +293,41 @@ Screenshots demonstrating the application's interface and functionality will be 
 
 ### 1. Login Page
 
-<img width="1919" height="869" alt="login" src="https://github.com/user-attachments/assets/3d821cad-893d-4e5a-993e-9b14acb663f8" />
+<img width="700" height="450" alt="login" src="https://github.com/user-attachments/assets/3d821cad-893d-4e5a-993e-9b14acb663f8" />
 
 
 ### 2. Registration Page
 
-<img width="1895" height="876" alt="register" src="https://github.com/user-attachments/assets/f7f0c906-c59e-4777-8d09-0c8ddc37c63d" />
+<img width="700" height="450" alt="register" src="https://github.com/user-attachments/assets/f7f0c906-c59e-4777-8d09-0c8ddc37c63d" />
 
 
 ### 3. User Dashboard
 
-<img width="1902" height="866" alt="machine" src="https://github.com/user-attachments/assets/d1df4d7c-6c62-49fb-84a3-2426ed0688ec" />
+<img width="900" height="550" alt="machine" src="https://github.com/user-attachments/assets/d1df4d7c-6c62-49fb-84a3-2426ed0688ec" />
 
 
 ### 4. Plastic Item Detection
 
-<img width="1915" height="862" alt="scan" src="https://github.com/user-attachments/assets/948e3030-3033-4fce-90bd-6b9db474f6f0" />
+<img width="900" height="550" alt="scan" src="https://github.com/user-attachments/assets/948e3030-3033-4fce-90bd-6b9db474f6f0" />
 
 
 ### 5. Reward Redemption
 
-<img width="1919" height="878" alt="redeems" src="https://github.com/user-attachments/assets/f94b6c44-93c7-462b-9b29-ac2f5f9f28ae" />
+<img width="800" height="550" alt="redeems" src="https://github.com/user-attachments/assets/f94b6c44-93c7-462b-9b29-ac2f5f9f28ae" />
 
 
 ### 6. Leaderboard
 
-<img width="1888" height="879" alt="leaderboard" src="https://github.com/user-attachments/assets/b26ed566-e53e-4b99-983b-88fa1fbdf890" />
+<img width="800" height="500" alt="leaderboard" src="https://github.com/user-attachments/assets/b26ed566-e53e-4b99-983b-88fa1fbdf890" />
 
-
-*Replace the sample image paths with your actual screenshot filenames.*
 
 ---
 
-## Testing
+## Functional Testing Scenarios
 
 The application can be tested using the following functional scenarios:
 
-| Test Scenario | Expected Result |
+| Testing Scenarios | Expected Result |
 |---|---|
 | User Registration | New user account is created |
 | User Login | Registered user can access the application |
